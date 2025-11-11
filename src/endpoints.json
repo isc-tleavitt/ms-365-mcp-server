@@ -570,5 +570,11 @@
     "toolName": "search-query",
     "scopes": ["Mail.Read", "Calendars.Read", "Files.Read.All", "People.Read"],
     "workScopes": ["Sites.Read.All", "Chat.Read", "ChannelMessage.Read.All"]
+  },
+  {
+    "pathPattern": "/copilot/retrieval",
+    "method": "post",
+    "toolName": "copilot-retrieval",
+    "workScopes": ["Sites.Read.All", "Files.Read.All"]
   }
 ]
